@@ -10,7 +10,7 @@ repositories {
 }
 
 ext {
-    springBootVersion = '4.0.6'
+    springBootVersion = '4.1.1'
 }
 
 dependencies {
